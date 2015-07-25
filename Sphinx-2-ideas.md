@@ -1,0 +1,1 @@
+Some ideas for a hypothetical version 2 of Sphinx.
