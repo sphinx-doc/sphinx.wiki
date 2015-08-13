@@ -62,11 +62,11 @@ Some ideas for a hypothetical version 2 of Sphinx.
   * Support Markdown officially
   * render/parser extension feature like:
 
-      .. image:: graphviz.dot
-      .. image:: visio.vsdx
-      .. image:: block.diag
-      .. table:: foo.csv
-      .. table:: bar.tsv
-      .. table:: baz.xls
+        .. image:: graphviz.dot
+        .. image:: visio.vsdx
+        .. image:: block.diag
+        .. table:: foo.csv
+        .. table:: bar.tsv
+        .. table:: baz.xls
 
-
+  * Customizable text writer: user specify text width, indent, blank lines, surrounded chars, so on.
